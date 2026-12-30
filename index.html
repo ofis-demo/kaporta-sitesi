@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profesyonel Kaporta & Boya Servisi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hero-bg { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/905xxxxxxxxxx" target="_blank" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg z-50 transition duration-300">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.328 0-6.031 2.703-6.031 6.031 0 1.063.281 2.078.781 2.953l-.563 2.063 2.109-.563c.844.469 1.828.75 2.859.75 3.328 0 6.031-2.703 6.031-6.031s-2.703-6.031-6.031-6.031zm0 11.156c-.891 0-1.734-.234-2.484-.641l-1.781.469.469-1.734c-.422-.734-.672-1.578-.672-2.484 0-2.766 2.25-5.016 5.016-5.016 2.766 0 5.016 2.25 5.016 5.016s-2.25 5.016-5.016 5.016zm2.766-3.656c-.141-.078-.844-.422-.984-.469s-.234-.078-.328.078c-.094.156-.375.469-.469.563s-.172.109-.328.031c-.156-.078-.656-.234-1.25-.766-.469-.422-.781-.938-.875-1.094s-.094-.234-.047-.328c.047-.047.109-.125.156-.188.047-.063.063-.109.094-.172s.016-.125-.016-.172c-.031-.047-.328-.797-.453-1.094-.125-.281-.25-.234-.328-.234-.094 0-.203-.016-.313-.016s-.297.047-.453.219c-.156.172-.609.594-.609 1.453s.422 1.688.484 1.766c.063.078.844 1.281 2.047 1.797.281.125.5.203.672.266.281.094.531.078.734.047.234-.031.844-.344.953-.672.109-.328.109-.609.078-.672-.031-.063-.094-.094-.234-.172z"/></svg>
+    </a>
+
+    <!-- Hero -->
+    <header class="hero-bg h-screen flex flex-col items-center justify-center text-white text-center px-4">
+        <h1 class="text-5xl md:text-7xl font-bold mb-6">Aracınızın İlk Günü Hali</h1>
+        <p class="text-xl mb-8">Profesyonel Kaporta, Boya ve Hasar Onarım Hizmetleri</p>
+        <a href="#iletisim" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-full text-lg transition duration-300">Hemen Fiyat Al</a>
+    </header>
+
+    <!-- Services -->
+    <section class="py-20 px-4 max-w-6xl mx-auto">
+        <h2 class="text-4xl font-bold text-center mb-16">Hizmetlerimiz</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-lg shadow-md border-t-4 border-blue-600">
+                <h3 class="text-2xl font-semibold mb-4">Kaporta Onarımı</h3>
+                <p>Modern ekipmanlarla, titiz işçilikle kaporta düzeltme işlemleri.</p>
+            </div>
+            <div class="bg-white p-8 rounded-lg shadow-md border-t-4 border-blue-600">
+                <h3 class="text-2xl font-semibold mb-4">Fırın Boya</h3>
+                <p>Fabrika standartlarında, renk tonu garantili boya uygulamaları.</p>
+            </div>
+            <div class="bg-white p-8 rounded-lg shadow-md border-t-4 border-blue-600">
+                <h3 class="text-2xl font-semibold mb-4">Hasar Onarım</h3>
+                <p>Sigorta işlemlerinizde profesyonel destek ve tam hasar giderme.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Why Us -->
+    <section class="bg-white py-20 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-4xl font-bold mb-6">Neden Biz?</h2>
+                <ul class="space-y-4 text-lg">
+                    <li class="flex items-start"><span class="text-blue-600 mr-2">✓</span> Uzman teknik kadro</li>
+                    <li class="flex items-start"><span class="text-blue-600 mr-2">✓</span> Fabrika standartları</li>
+                    <li class="flex items-start"><span class="text-blue-600 mr-2">✓</span> Hızlı teslimat</li>
+                    <li class="flex items-start"><span class="text-blue-600 mr-2">✓</span> Sigorta desteği</li>
+                </ul>
+            </div>
+            <div class="bg-gray-100 p-6 rounded-lg">
+                <p class="text-gray-700">"Aracımın kaportasını burada yaptırdım. Çok memnunum, fiyatı uygun ve işçilik harika. Kesinlikle tavsiye ederim!"</p>
+                <p class="text-gray-500 mt-2">— Ahmet Y.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-20 px-4 bg-gray-100">
+        <h2 class="text-4xl font-bold text-center mb-10">Konumumuz</h2>
+        <div class="max-w-4xl mx-auto w-full h-96 bg-gray-300 rounded-lg overflow-hidden shadow-lg">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3000!2d28.9784!3d41.0082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDHCsDAwJzI5LjUiTiAyOMKwNTgnNDIuMiJF!5e0!3m2!1str!2str!4v1620000000000!5m2!1str!2str" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="iletisim" class="bg-gray-900 text-white py-20 px-4">
+        <h2 class="text-4xl font-bold mb-8">Bizimle İletişime Geçin</h2>
+        <p class="text-xl mb-4">Hızlı fiyat teklifi için bizi arayın veya mesaj gönderin.</p>
+        <div class="text-3xl font-bold text-blue-400 mb-8">05xx xxx xx xx</div>
+        <a href="tel:+905xxxxxxxx" class="inline-block border-2 border-blue-600 hover:bg-blue-600 py-3 px-8 rounded transition duration-300">Hemen Ara</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-8 px-4 text-center">
+        <p>&copy; 2024 Profesyonel Kaporta & Boya Servisi. Tüm hakları saklarıdır.</p>
+    </footer>
+
+</body>
+</html>
